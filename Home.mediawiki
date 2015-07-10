@@ -1,0 +1,10 @@
+Welcome to the CSharpScripts wiki!
+
+C#で記述したスクリプトをFiddler上で動かすエクステンション「CSharpScript」の実用サンプルスクリプトです。
+
+Fiddlerは
+
+CSharpScriptは
+
+で配布しています。
+
